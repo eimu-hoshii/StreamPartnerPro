@@ -1,0 +1,96 @@
+{
+    "system": {
+        "ui_language": "ja",
+        "prompt": "You are a helpful streaming partner AI.",
+        "max_history": 20,
+        "llm_provider": "openai",
+        "user_dictionary": []
+    },
+    "api_keys": {
+        "openai": "",
+        "deepl": "",
+        "gemini": ""
+    },
+    "translation": {
+        "enabled": true,
+        "provider": "deepl",
+        "user_enabled": true,
+        "ai_enabled": true,
+        "target_langs": [
+            "EN"
+        ]
+    },
+    "audio": {
+        "input_device": "Default",
+        "output_device": "Default",
+        "tts_provider": "aivisspeech",
+        "tts_speaker_id": 888753760,
+        "tts_url": "http://127.0.0.1:10101",
+        "edge_tts_voice": "ja-JP-NanamiNeural"
+    },
+    "display": {
+        "background_color": "#00FF00",
+        "subtitle_duration": 5,
+        "show_placeholders": true
+    },
+    "avatar": {
+        "enabled": true,
+        "scale": 1.0,
+        "threshold": 0.01,
+        "lipsync_source": "mic",
+        "is_flipped": false,
+        "idle_image": "",
+        "blinking_image": "",
+        "speaking_image": ""
+    },
+    "layout": {
+        "avatar": {
+            "x": 500,
+            "y": 300
+        },
+        "userMain": {
+            "x": 100,
+            "y": 700,
+            "style": {
+                "fontSize": 32,
+                "color": "#FFFFFF",
+                "strokeColor": "#000000",
+                "strokeWidth": 4,
+                "fontFamily": "'M PLUS Rounded 1c', sans-serif"
+            }
+        },
+        "userSub": {
+            "x": 100,
+            "y": 750,
+            "style": {
+                "fontSize": 24,
+                "color": "#AAAAAA",
+                "strokeColor": "#000000",
+                "strokeWidth": 2,
+                "fontFamily": "sans-serif"
+            }
+        },
+        "aiMain": {
+            "x": 100,
+            "y": 850,
+            "style": {
+                "fontSize": 32,
+                "color": "#FFEE00",
+                "strokeColor": "#000000",
+                "strokeWidth": 4,
+                "fontFamily": "'M PLUS Rounded 1c', sans-serif"
+            }
+        },
+        "aiSub": {
+            "x": 100,
+            "y": 900,
+            "style": {
+                "fontSize": 24,
+                "color": "#EEEEEE",
+                "strokeColor": "#000000",
+                "strokeWidth": 2,
+                "fontFamily": "sans-serif"
+            }
+        }
+    }
+}

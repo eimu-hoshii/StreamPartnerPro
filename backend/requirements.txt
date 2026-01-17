@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-socketio
+python-multipart
+numpy
+sounddevice
+PyAudio
+openai
+requests
+faster-whisper
+google-generativeai
+edge-tts
+deep-translator
